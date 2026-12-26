@@ -98,7 +98,8 @@
    "status": "draft",
    "url": "https://adhamrizk.com/?p=194",
    "id": 194,
-   "at": "2026-12-24T17:41:09+00:00"
+   "at": "2026-12-24T17:41:09+00:00",
+   "rescues": 1
   },
   "guide:advantage-campagnes-pme": {
    "status": "published",
@@ -117,7 +118,13 @@
    "url": "https://adhamrizk.com/?p=205",
    "id": 205,
    "at": "2026-12-25T20:58:09+00:00"
+  },
+  "case:cuisiniste-vendre-des-projets-a-15-000": {
+   "status": "draft",
+   "url": "https://adhamrizk.com/?p=209",
+   "id": 209,
+   "at": "2026-12-26T16:55:53+00:00"
   }
  },
- "runs": 22
+ "runs": 23
 }
