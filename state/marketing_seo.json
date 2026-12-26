@@ -99,7 +99,7 @@
    "url": "https://adhamrizk.com/?p=194",
    "id": 194,
    "at": "2026-12-24T17:41:09+00:00",
-   "rescues": 1
+   "rescues": 2
   },
   "guide:advantage-campagnes-pme": {
    "status": "published",
@@ -124,7 +124,13 @@
    "url": "https://adhamrizk.com/?p=209",
    "id": 209,
    "at": "2026-12-26T16:55:53+00:00"
+  },
+  "guide:performance-max-pme-est-ce-rentable": {
+   "status": "draft",
+   "url": "https://adhamrizk.com/?p=213",
+   "id": 213,
+   "at": "2026-12-26T19:48:08+00:00"
   }
  },
- "runs": 23
+ "runs": 24
 }
