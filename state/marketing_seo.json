@@ -114,10 +114,11 @@
    "at": "2026-12-25T17:38:17+00:00"
   },
   "guide:mots-cles-negatifs-google-ads-artisan": {
-   "status": "draft",
-   "url": "https://adhamrizk.com/?p=205",
+   "status": "published",
+   "url": "https://adhamrizk.com/mots-cles-negatifs-google-ads-artisan/",
    "id": 205,
-   "at": "2026-12-25T20:58:09+00:00"
+   "at": "2026-12-25T20:58:09+00:00",
+   "rescues": 1
   },
   "case:cuisiniste-vendre-des-projets-a-15-000": {
    "status": "draft",
@@ -130,7 +131,13 @@
    "url": "https://adhamrizk.com/?p=213",
    "id": 213,
    "at": "2026-12-26T19:48:08+00:00"
+  },
+  "companion:meta-ads-03": {
+   "status": "draft",
+   "url": "https://adhamrizk.com/?p=217",
+   "id": 217,
+   "at": "2026-12-27T17:16:42+00:00"
   }
  },
- "runs": 24
+ "runs": 25
 }
