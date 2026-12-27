@@ -124,7 +124,8 @@
    "status": "draft",
    "url": "https://adhamrizk.com/?p=209",
    "id": 209,
-   "at": "2026-12-26T16:55:53+00:00"
+   "at": "2026-12-26T16:55:53+00:00",
+   "rescues": 1
   },
   "guide:performance-max-pme-est-ce-rentable": {
    "status": "draft",
@@ -137,7 +138,13 @@
    "url": "https://adhamrizk.com/?p=217",
    "id": 217,
    "at": "2026-12-27T17:16:42+00:00"
+  },
+  "guide:suivi-des-appels-google-ads-artisan": {
+   "status": "published",
+   "url": "https://adhamrizk.com/suivi-appels-google-ads-artisan/",
+   "id": 221,
+   "at": "2026-12-27T20:08:46+00:00"
   }
  },
- "runs": 25
+ "runs": 26
 }
