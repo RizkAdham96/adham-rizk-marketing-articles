@@ -1,4 +1,4 @@
-name: Social Quality CI
+name: GamerQuest (archivé) — Social Quality CI
 
 on:
   pull_request:

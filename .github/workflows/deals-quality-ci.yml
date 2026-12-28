@@ -1,4 +1,4 @@
-name: Deals Quality CI
+name: GamerQuest (archivé) — Deals Quality CI
 
 on:
   pull_request:

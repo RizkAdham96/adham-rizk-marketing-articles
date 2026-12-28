@@ -1,4 +1,4 @@
-name: Run Trending SEO WordPress Draft Test
+name: GamerQuest (archivé) — Run Trending SEO WordPress Draft Test
 
 on:
   workflow_dispatch:

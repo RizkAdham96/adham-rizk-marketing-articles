@@ -1,4 +1,4 @@
-name: Repair Missing Featured Images
+name: GamerQuest (archivé) — Repair Missing Featured Images
 
 on:
   workflow_dispatch:

@@ -1,4 +1,4 @@
-name: SEO Quality CI
+name: GamerQuest (archivé) — SEO Quality CI
 
 on:
   pull_request:

@@ -1,4 +1,4 @@
-name: GamerQuest Automation
+name: GamerQuest (archivé) — Automation
 
 on:
   workflow_dispatch:

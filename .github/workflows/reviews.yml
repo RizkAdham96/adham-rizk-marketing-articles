@@ -1,4 +1,4 @@
-name: GamerQuest Tests & Avis Automation
+name: GamerQuest (archivé) — Tests name: GamerQuest Tests & Avis Automation Avis Automation
 
 on:
   workflow_dispatch:

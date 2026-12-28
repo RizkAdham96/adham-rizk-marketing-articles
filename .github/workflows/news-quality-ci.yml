@@ -1,4 +1,4 @@
-name: News Quality CI
+name: GamerQuest (archivé) — News Quality CI
 
 on:
   pull_request:

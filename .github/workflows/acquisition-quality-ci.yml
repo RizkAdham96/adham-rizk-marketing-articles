@@ -1,4 +1,4 @@
-name: Acquisition Quality CI
+name: GamerQuest (archivé) — Acquisition Quality CI
 
 on:
   pull_request:

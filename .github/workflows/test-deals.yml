@@ -1,4 +1,4 @@
-name: GamerQuest Deals Automation
+name: GamerQuest (archivé) — Deals Automation
 
 on:
   workflow_dispatch:

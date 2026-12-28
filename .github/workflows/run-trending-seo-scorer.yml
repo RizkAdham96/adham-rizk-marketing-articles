@@ -1,4 +1,4 @@
-name: Run Trending SEO Scorer
+name: GamerQuest (archivé) — Run Trending SEO Scorer
 
 on:
   workflow_dispatch:

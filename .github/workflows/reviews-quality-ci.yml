@@ -1,4 +1,4 @@
-name: Reviews Quality CI
+name: GamerQuest (archivé) — Reviews Quality CI
 
 on:
   pull_request:

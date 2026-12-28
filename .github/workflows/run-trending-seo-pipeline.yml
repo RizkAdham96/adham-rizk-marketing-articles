@@ -1,4 +1,4 @@
-name: Run Trending SEO Pipeline
+name: GamerQuest (archivé) — Run Trending SEO Pipeline
 
 on:
   workflow_dispatch:

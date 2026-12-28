@@ -1,4 +1,4 @@
-name: Automation Policy CI
+name: GamerQuest (archivé) — Automation Policy CI
 
 on:
   pull_request:

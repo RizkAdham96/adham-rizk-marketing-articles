@@ -1,4 +1,4 @@
-name: GamerQuest Social Publish Recovery
+name: GamerQuest (archivé) — Social Publish Recovery
 
 on:
   workflow_dispatch:
