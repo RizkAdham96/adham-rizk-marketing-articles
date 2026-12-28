@@ -125,7 +125,7 @@
    "url": "https://adhamrizk.com/?p=209",
    "id": 209,
    "at": "2026-12-26T16:55:53+00:00",
-   "rescues": 1
+   "rescues": 2
   },
   "guide:performance-max-pme-est-ce-rentable": {
    "status": "draft",
@@ -144,7 +144,13 @@
    "url": "https://adhamrizk.com/suivi-appels-google-ads-artisan/",
    "id": 221,
    "at": "2026-12-27T20:08:46+00:00"
+  },
+  "case:restaurant-libanais-construire-une-base-de-clients-fideles": {
+   "status": "published",
+   "url": "https://adhamrizk.com/fidelisation-restaurant-emails-sms/",
+   "id": 225,
+   "at": "2026-12-28T21:25:59+00:00"
   }
  },
- "runs": 26
+ "runs": 27
 }
