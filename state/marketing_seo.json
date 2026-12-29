@@ -157,14 +157,21 @@
    "status": "draft",
    "url": "https://adhamrizk.com/?p=229",
    "id": 229,
-   "at": "2026-12-29T00:24:46+00:00"
+   "at": "2026-12-29T00:24:46+00:00",
+   "rescues": 1
   },
   "guide:utm-parametres-instagram-suivi": {
    "status": "published",
    "url": "https://adhamrizk.com/utm-parametres-instagram-suivi/",
    "id": 233,
    "at": "2026-12-29T18:28:05+00:00"
+  },
+  "guide:cout-d-acquisition-client-calcul-pme": {
+   "status": "draft",
+   "url": "https://adhamrizk.com/?p=237",
+   "id": 237,
+   "at": "2026-12-29T22:12:27+00:00"
   }
  },
- "runs": 29
+ "runs": 30
 }
