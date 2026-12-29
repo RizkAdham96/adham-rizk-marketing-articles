@@ -128,10 +128,11 @@
    "rescues": 2
   },
   "guide:performance-max-pme-est-ce-rentable": {
-   "status": "draft",
-   "url": "https://adhamrizk.com/?p=213",
+   "status": "published",
+   "url": "https://adhamrizk.com/performance-max-pme-rentable-controle/",
    "id": 213,
-   "at": "2026-12-26T19:48:08+00:00"
+   "at": "2026-12-26T19:48:08+00:00",
+   "rescues": 1
   },
   "companion:meta-ads-03": {
    "status": "draft",
@@ -150,7 +151,13 @@
    "url": "https://adhamrizk.com/fidelisation-restaurant-emails-sms/",
    "id": 225,
    "at": "2026-12-28T21:25:59+00:00"
+  },
+  "guide:google-analytics-4-pour-pme-par-ou-commencer": {
+   "status": "draft",
+   "url": "https://adhamrizk.com/?p=229",
+   "id": 229,
+   "at": "2026-12-29T00:24:46+00:00"
   }
  },
- "runs": 27
+ "runs": 28
 }
