@@ -173,18 +173,24 @@
    "at": "2026-12-31T21:36:52+00:00"
   },
   "case:couvreur-gerer-la-saisonnalite-de-la-demande": {
-   "status": "draft",
-   "url": "https://adhamrizk.com/?p=241",
+   "status": "published",
+   "url": "https://adhamrizk.com/google-ads-couvreur-saisonnality/",
    "id": 241,
    "at": "2026-12-31T18:26:11+00:00",
-   "rescues": 1
+   "rescues": 2
   },
   "case:boulangerie-patisserie-vendre-les-gateaux-de-fete-en-ligne": {
    "status": "published",
    "url": "https://adhamrizk.com/vendre-gateaux-en-ligne-marge-precommande/",
    "id": 254,
    "at": "2027-01-01T18:46:16+00:00"
+  },
+  "guide:roas-rentable-calcul-marge": {
+   "status": "draft",
+   "url": "https://adhamrizk.com/?p=258",
+   "id": 258,
+   "at": "2027-01-01T22:00:34+00:00"
   }
  },
- "runs": 35
+ "runs": 36
 }
