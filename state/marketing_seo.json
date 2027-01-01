@@ -176,8 +176,15 @@
    "status": "draft",
    "url": "https://adhamrizk.com/?p=241",
    "id": 241,
-   "at": "2026-12-31T18:26:11+00:00"
+   "at": "2026-12-31T18:26:11+00:00",
+   "rescues": 1
+  },
+  "case:boulangerie-patisserie-vendre-les-gateaux-de-fete-en-ligne": {
+   "status": "published",
+   "url": "https://adhamrizk.com/vendre-gateaux-en-ligne-marge-precommande/",
+   "id": 254,
+   "at": "2027-01-01T18:46:16+00:00"
   }
  },
- "runs": 34
+ "runs": 35
 }
